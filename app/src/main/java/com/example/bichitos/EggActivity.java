@@ -118,7 +118,7 @@ public class EggActivity extends AppCompatActivity {
                 reduceHatchTime(RUB_REDUCTION);
                 showRubAnimation();
                 updateMessage("The egg feels cozy!");
-                Toast.makeText(this, "-30 seconds!", Toast.LENGTH_SHORT).show();
+                //Toast.makeText(this, "-30 seconds!", Toast.LENGTH_SHORT).show();
             }
         });
 
